@@ -17,4 +17,9 @@ Projeto Integrador desenvolvido ao longo da disciplina de Programação Web, ond
    > Permite cadastrar várias despesas e dividir o valor total entre um grupo de pessoas.
 
 ## 📁 Estrutura do Projeto
-
+central-de-utilidades/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
